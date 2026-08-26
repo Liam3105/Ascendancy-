@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 222 15% 6%;
+    --foreground: 0 0% 96%;
+    --card: 222 13% 10%;
+    --card-foreground: 0 0% 96%;
+    --muted: 222 11% 15%;
+    --muted-foreground: 220 9% 62%;
+    --border: 220 10% 18%;
+    --primary: 0 0% 96%;
+    --primary-foreground: 222 15% 8%;
+    --radius: 1rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+  html {
+    @apply bg-background;
+  }
+  body {
+    @apply min-h-dvh bg-background text-foreground antialiased;
+    background-image: radial-gradient(
+      circle at 50% -20%,
+      rgba(255, 255, 255, 0.08),
+      transparent 38rem
+    );
+  }
+  ::selection {
+    @apply bg-white/20 text-white;
+  }
+}

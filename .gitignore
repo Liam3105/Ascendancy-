@@ -1,0 +1,14 @@
+/node_modules
+/.next/
+/.next-build-*/
+/out/
+/build
+.env
+.env.local
+.env.*.local
+!.env.example
+*.tsbuildinfo
+.eslintcache
+coverage/
+.ascendancy-local/
+.DS_Store
